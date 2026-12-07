@@ -1,0 +1,49 @@
+# Python bytecode, pytest & ruff cache
+__pycache__/
+pycache/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+
+# Unpublished Manuscripts & Presentation Slides
+paper/
+presentation/
+
+# Experiment outputs, logs, and heavy binary checkpoints
+logs/
+best_labels/
+output_v*/
+output_old/
+.old/
+*.npy
+*.npz
+*.log
+
+# C++ Build Artifacts
+*.o
+*.so
+*.out
+optimal46_cpu
+optimal46_cpu_cplex
+optimal46_cpu_dbg
+
+# OS & Editor Files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.nav
+*.snm
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+

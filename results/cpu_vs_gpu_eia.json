@@ -1,0 +1,90 @@
+[
+  {
+    "tag": "cpu_EIA_k3_full_3600s",
+    "dataset": "EIA.csv",
+    "k": 3,
+    "ablation": "full",
+    "il": 0.35180306588147003,
+    "sse": 158.3535960145673,
+    "time": 2864.206437587738,
+    "wall": 2872.8578264713287,
+    "converged": true,
+    "time_limit_reached": false,
+    "rel_improvement_pct": 24.060636083334362,
+    "accepted_moves": 13,
+    "cg_iters": 12,
+    "columns_generated": 1183,
+    "pool_size": 5949,
+    "ilp_solve_time": 0.6423225402832031,
+    "ilp_improved_incumbent": true,
+    "solver_status": "optimal",
+    "stage_time": {
+      "flow": 24.047685384750366,
+      "cycle": 2821.191497325897,
+      "pairwise": 1.5030121803283691,
+      "spatial": 4.5299530029296875e-06,
+      "ilp": 5.3325841426849365,
+      "dp": 12.1195809841156
+    },
+    "stage_delta": {
+      "flow": 34.85442023325595,
+      "cycle": 8.68963549349428,
+      "pairwise": 0.9980750500908471,
+      "spatial": 0.0,
+      "ilp": 5.256789898623538,
+      "dp": 0.3738494095596252
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  },
+  {
+    "tag": "cpu_EIA_k10_full_3600s",
+    "dataset": "EIA.csv",
+    "k": 10,
+    "ablation": "full",
+    "il": 1.9693930386736165,
+    "sse": 886.4631945677684,
+    "time": 3613.0339691638947,
+    "wall": 3622.0922129154205,
+    "converged": false,
+    "time_limit_reached": true,
+    "rel_improvement_pct": 8.225526393642637,
+    "accepted_moves": 19,
+    "cg_iters": 237,
+    "columns_generated": 83747,
+    "pool_size": 7988,
+    "ilp_solve_time": 1.2028028964996338,
+    "ilp_improved_incumbent": true,
+    "solver_status": "optimal",
+    "stage_time": {
+      "flow": 34.33543372154236,
+      "cycle": 3514.703677415848,
+      "pairwise": 1.4421424865722656,
+      "spatial": 8.58306884765625e-06,
+      "ilp": 40.05804491043091,
+      "dp": 22.4903781414032
+    },
+    "stage_delta": {
+      "flow": 68.96045246814003,
+      "cycle": 5.374450048380822,
+      "pairwise": 4.245355979481246,
+      "spatial": 0.0,
+      "ilp": 0.1249579151844955,
+      "dp": 0.7463578379392857
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "tag": "cpu_Tarragona_k3_full",
+    "dataset": "Tarragona.csv",
+    "k": 3,
+    "ablation": "full",
+    "il": 14.468343314323691,
+    "sse": 1568.6577821389747,
+    "time": 46.00462055206299,
+    "wall": 47.710795164108276,
+    "converged": true,
+    "time_limit_reached": false,
+    "rel_improvement_pct": 8.76782408829288,
+    "accepted_moves": 8,
+    "cg_iters": 14,
+    "columns_generated": 1405,
+    "pool_size": 3192,
+    "ilp_solve_time": 2.090723752975464,
+    "ilp_improved_incumbent": true,
+    "solver_status": "optimal",
+    "stage_time": {
+      "flow": 2.5669686794281006,
+      "cycle": 37.42674779891968,
+      "pairwise": 0.42321228981018066,
+      "spatial": 2.384185791015625e-06,
+      "ilp": 4.550736427307129,
+      "dp": 1.0342605113983154
+    },
+    "stage_delta": {
+      "flow": 25.161974238417542,
+      "cycle": 116.61351926958741,
+      "pairwise": 4.0416240933718655,
+      "spatial": 0.0,
+      "ilp": 4.937978953996208,
+      "dp": 0.0
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  },
+  {
+    "tag": "cpu_Tarragona_k10_full",
+    "dataset": "Tarragona.csv",
+    "k": 10,
+    "ablation": "full",
+    "il": 30.13841533134008,
+    "sse": 3267.6069902238914,
+    "time": 105.27224564552307,
+    "wall": 107.02578854560852,
+    "converged": true,
+    "time_limit_reached": false,
+    "rel_improvement_pct": 20.16829170296447,
+    "accepted_moves": 22,
+    "cg_iters": 63,
+    "columns_generated": 17809,
+    "pool_size": 6674,
+    "ilp_solve_time": 7.894737243652344,
+    "ilp_improved_incumbent": false,
+    "solver_status": "optimal",
+    "stage_time": {
+      "flow": 8.699713230133057,
+      "cycle": 55.07515549659729,
+      "pairwise": 0.6495485305786133,
+      "spatial": 3.337860107421875e-06,
+      "ilp": 38.66906547546387,
+      "dp": 2.176396131515503
+    },
+    "stage_delta": {
+      "flow": 729.316076988217,
+      "cycle": 95.90593828114379,
+      "pairwise": 0.16999474108433787,
+      "spatial": 0.0,
+      "ilp": 0.0,
+      "dp": 0.12021258004187985
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  },
+  {
+    "tag": "cpu_Census_k3_full",
+    "dataset": "census.csv",
+    "k": 3,
+    "ablation": "full",
+    "il": 4.668907209960671,
+    "sse": 655.5145722784782,
+    "time": 57.868887424468994,
+    "wall": 59.78619909286499,
+    "converged": true,
+    "time_limit_reached": false,
+    "rel_improvement_pct": 24.272223605415405,
+    "accepted_moves": 9,
+    "cg_iters": 15,
+    "columns_generated": 1364,
+    "pool_size": 3609,
+    "ilp_solve_time": 1.1806845664978027,
+    "ilp_improved_incumbent": true,
+    "solver_status": "optimal",
+    "stage_time": {
+      "flow": 4.086236000061035,
+      "cycle": 48.247634172439575,
+      "pairwise": 0.33677172660827637,
+      "spatial": 4.5299530029296875e-06,
+      "ilp": 3.78083872795105,
+      "dp": 1.4140655994415283
+    },
+    "stage_delta": {
+      "flow": 89.22197458602454,
+      "cycle": 96.28941960557859,
+      "pairwise": 7.262065891100065,
+      "spatial": 0.0,
+      "ilp": 17.331695944158128,
+      "dp": 0.0
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  },
+  {
+    "tag": "cpu_Census_k10_full",
+    "dataset": "census.csv",
+    "k": 10,
+    "ablation": "full",
+    "il": 11.689091591486825,
+    "sse": 1641.1484594447502,
+    "time": 178.77996063232422,
+    "wall": 180.77911067008972,
+    "converged": true,
+    "time_limit_reached": false,
+    "rel_improvement_pct": 34.527609143586865,
+    "accepted_moves": 13,
+    "cg_iters": 120,
+    "columns_generated": 20396,
+    "pool_size": 8030,
+    "ilp_solve_time": 14.724369287490845,
+    "ilp_improved_incumbent": false,
+    "solver_status": "feasible_time_limited",
+    "stage_time": {
+      "flow": 8.05923342704773,
+      "cycle": 63.018810987472534,
+      "pairwise": 0.8048851490020752,
+      "spatial": 3.5762786865234375e-06,
+      "ilp": 104.07943725585938,
+      "dp": 2.8146724700927734
+    },
+    "stage_delta": {
+      "flow": 757.0834518661186,
+      "cycle": 102.67138820674518,
+      "pairwise": 3.0283628873639827,
+      "spatial": 0.0,
+      "ilp": 0.0,
+      "dp": 2.695082055808598
+    },
+    "hardware": {
+      "gpu": "CPU",
+      "torch_version": "2.12.0+cu126",
+      "cuda_available": false,
+      "numpy_version": "2.4.4",
+      "cplex_version": "22.2.0.0"
+    },
+    "code_hash": "5a3c8f921cc0"
+  }
+]

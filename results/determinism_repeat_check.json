@@ -1,0 +1,80 @@
+[
+  {
+    "dataset": "Tarragona",
+    "k": 3,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 14.468343314323691,
+    "il_run2": 14.468343314323691,
+    "sse_run1": 1568.6577821389747,
+    "sse_run2": 1568.6577821389747,
+    "hash_run1": "efcf3792207168976dd1ddeda4fd5fa1a39f760c4e0acc7a2a46ef8229724be0",
+    "hash_run2": "efcf3792207168976dd1ddeda4fd5fa1a39f760c4e0acc7a2a46ef8229724be0",
+    "identical_labels": true
+  },
+  {
+    "dataset": "Tarragona",
+    "k": 10,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 30.139012714005975,
+    "il_run2": 30.139012714005975,
+    "sse_run1": 3267.6717584525277,
+    "sse_run2": 3267.6717584525277,
+    "hash_run1": "71437dc7cb393a715a09a3109baf729daf228df0b7463e275e3476adc0bcf78e",
+    "hash_run2": "71437dc7cb393a715a09a3109baf729daf228df0b7463e275e3476adc0bcf78e",
+    "identical_labels": true
+  },
+  {
+    "dataset": "Census",
+    "k": 3,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 4.668907209960671,
+    "il_run2": 4.668907209960671,
+    "sse_run1": 655.5145722784782,
+    "sse_run2": 655.5145722784782,
+    "hash_run1": "f6dc8e531f5af7eb4e6cdfd6dc274baf6014707d36b78cd0f6fa6f2629186af9",
+    "hash_run2": "f6dc8e531f5af7eb4e6cdfd6dc274baf6014707d36b78cd0f6fa6f2629186af9",
+    "identical_labels": true
+  },
+  {
+    "dataset": "Census",
+    "k": 10,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 11.689091591486825,
+    "il_run2": 11.689091591486825,
+    "sse_run1": 1641.1484594447502,
+    "sse_run2": 1641.1484594447502,
+    "hash_run1": "68387bf6554bc73ca31f31e666e0dac0816ffe83e9b2904b7bf6a47151187492",
+    "hash_run2": "68387bf6554bc73ca31f31e666e0dac0816ffe83e9b2904b7bf6a47151187492",
+    "identical_labels": true
+  },
+  {
+    "dataset": "EIA",
+    "k": 5,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 0.7329857915569676,
+    "il_run2": 0.7329857915569676,
+    "sse_run1": 329.9315644956223,
+    "sse_run2": 329.9315644956223,
+    "hash_run1": "ac80dd92e954c8aa436694f38304eeaf922ab08d8d768f865f7bbae3b6c4e875",
+    "hash_run2": "ac80dd92e954c8aa436694f38304eeaf922ab08d8d768f865f7bbae3b6c4e875",
+    "identical_labels": true
+  },
+  {
+    "dataset": "EIA",
+    "k": 10,
+    "code_hash": "5a3c8f921cc0",
+    "hash_spec": "sha256(np.asarray(labels, dtype=np.int64).tobytes()) [little-endian 64-bit signed ints, record order 0..n-1]",
+    "il_run1": 1.9693930386736165,
+    "il_run2": 1.9693930386736165,
+    "sse_run1": 886.4631945677684,
+    "sse_run2": 886.4631945677684,
+    "hash_run1": "0b787c6698a13106b1ebe8d18d9076611cd768517a30d10ed306ab48f9d49ea8",
+    "hash_run2": "0b787c6698a13106b1ebe8d18d9076611cd768517a30d10ed306ab48f9d49ea8",
+    "identical_labels": true
+  }
+]
